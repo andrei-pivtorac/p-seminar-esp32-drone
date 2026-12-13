@@ -1,0 +1,12 @@
+# VS Code Einstellungen
+.vscode/
+
+# Betriebssystem-Dateien (Windows / macOS)
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Arduino / Build-Artefakte (falls mal lokal gebaut wird)
+*.elf
+*.bin
+*.map
